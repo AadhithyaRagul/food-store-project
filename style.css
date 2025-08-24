@@ -1,0 +1,217 @@
+.first-div{
+    background-image: url(./food.jpeg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.View-button{
+    background-color: yellow;
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+.top{
+    width: 55px;    
+    height: 55px;
+}
+.zero-div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 50px;
+}
+.aadhi{
+    display: flex;
+    gap: 18px;
+
+}
+.order-button{
+    border-radius: 8px;
+    border: solid;
+    font-size: 18px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+
+}
+.food-service{
+    text-align: center;
+    width: 400px;
+    border-radius: 10px;
+    padding: 8px;
+    border: 1px solid white;
+    box-shadow: 0 20px 15px -3px rgba(0, 0, 0,  0.1);
+    
+}
+.foods{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.third-div{
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0px 40px;
+}
+.plate {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.topic {
+    width: 100%;
+
+}
+.heading{
+    width: 68%;
+}
+.para {
+    width: 80%;
+    font-size: 20px;
+}
+.menu-button{
+    font-size: 25px;
+    background-color: yellow;
+    color: black;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 10px 10px 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.non-veg{
+    
+    display: flex;
+    justify-content: center;
+    height: 200px;
+    gap: 90px;
+    
+    
+}
+
+.view{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.non{
+    margin-top: 50px;
+    box-shadow: 0 20px 15px -3px rgba(0, 0, 0,  0.1);
+    padding: 4px;
+    border-radius: 10px;
+    
+    
+}
+.nonimage{
+    width: 220px;
+}
+.image{
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 80px 0px 80px;
+}
+.second-row{
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 80px 0px 80px;
+}
+.order-button{
+    background-color: yellow;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    padding: 7px 10px 7px 10px;
+}
+.paragraph{
+    width: 400px;
+    font-size: 17px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.payoption{
+    width: 70px;
+    height: 70px;
+    
+}
+.payment{
+    width: 225px;
+    height: 225px;
+    margin-left: 500px;
+    margin-top: 50px;
+}
+.madesh{
+    margin-left: 100px;
+    margin-top: 40px;
+    display: flex;
+}
+.gpay{
+    display: flex;
+    gap: 30px;
+
+}
+.last{
+    width: 350px;
+}
+.get-button{
+    background-color: yellow;
+    color: black;
+    padding:10px 10px 10px 10px ;
+    border: none;
+    border-radius: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.fourth-div{
+    margin-left: 100px;
+}
+.abin{
+    margin-top: 40px;
+    display: flex;
+}
+.gift{
+    width: 150px;
+    height: 150px;
+    margin-left: 600px;
+}
+.follow{
+    text-align: center;
+}
+.cir {
+    width: 45px;
+    height: 45px;
+    border-radius: 100%;
+    background-color: darkgoldenrod;
+}
+.circle{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.punch{
+    width: 110px;
+    height: 100px;
+    margin-left: 47%;
+    padding-top: 80px;
+
+}
+.com{
+    text-align: center;
+    font-size: 20px;
+    color: white;
+}
+.final{
+    background-color: black;
+    height: 300px;
+    margin-top: 20px;
+}
